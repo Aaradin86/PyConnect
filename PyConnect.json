@@ -1,0 +1,18 @@
+{
+  "id": {
+    "channel": "1553628712824737865"
+  },
+  "server": {
+    "host": "192.168.1.1",
+    "port": "9000",
+    "user": "telnet",
+    "password": "eqemu"
+  },
+  "sql": {
+    "host": "192.168.1.1",
+    "db": "peq",
+    "user": "",
+    "password": ""
+  },
+  "token": ""
+}
